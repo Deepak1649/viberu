@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# environment files
+
+
+# build output
+dist/
+build/
+.next/
+out/
+
+# uploads
+uploads/
+
+# prisma generated files (optional)
+prisma/generated/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+docker-data/
+
+# coverage
+coverage/
